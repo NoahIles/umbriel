@@ -273,6 +273,8 @@ namespace umbriel {
     void emitRendererLostForTest();
     [[nodiscard]] bool injectPlaneCursor(std::string_view spec, std::string* error);
 #endif
+    // Rebuild the renderer and allocator once the current dispatch unwinds; repeated requests coalesce.
+    void requestRendererRecovery();
     Ipc* ipc() const { return m_ipc.get(); }
     // Owners register themselves for the frame tick. The registry is kept in phase order, so the three traversals above
     // never re-state which owners exist or in what order they run.
