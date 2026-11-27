@@ -142,6 +142,7 @@ namespace umbriel {
             || lhs.matchFullscreen != rhs.matchFullscreen
             || lhs.matchMaximized != rhs.matchMaximized
             || lhs.matchMaximizedToEdges != rhs.matchMaximizedToEdges
+            || lhs.matchWindowedFullscreen != rhs.matchWindowedFullscreen
             || lhs.matchPinned != rhs.matchPinned
             || lhs.matchScratchpad != rhs.matchScratchpad
             || lhs.matchAlone != rhs.matchAlone
