@@ -626,6 +626,7 @@ namespace umbriel {
     if (!windowed && m_toplevel != nullptr) {
       m_windowedFullscreenExitSerial = m_toplevel->base->scheduled_serial;
     }
+    refreshStateRuleEffects();
   }
 
   void View::applyDeferredUnfullscreen() {

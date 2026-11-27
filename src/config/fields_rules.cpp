@@ -209,6 +209,7 @@ namespace umbriel {
           strict(boolean("is_fullscreen", &W::matchFullscreen)),
           strict(boolean("is_maximized", &W::matchMaximized)),
           strict(boolean("is_maximized_to_edges", &W::matchMaximizedToEdges)),
+          strict(boolean("is_windowed_fullscreen", &W::matchWindowedFullscreen)),
           strict(boolean("is_pinned", &W::matchPinned)),
           strict(boolean("is_scratchpad", &W::matchScratchpad)),
           strict(boolean("is_alone", &W::matchAlone)),
