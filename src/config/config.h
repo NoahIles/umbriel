@@ -507,6 +507,7 @@ namespace umbriel {
     bool fullscreen = false;
     bool maximized = false;
     bool maximizedToEdges = false;
+    bool windowedFullscreen = false;
     bool pinned = false;
     bool scratchpad = false;
     bool alone = false;
@@ -553,6 +554,7 @@ namespace umbriel {
     std::optional<bool> matchFullscreen;
     std::optional<bool> matchMaximized;
     std::optional<bool> matchMaximizedToEdges;
+    std::optional<bool> matchWindowedFullscreen;
     std::optional<bool> matchPinned;
     std::optional<bool> matchScratchpad;
     std::optional<bool> matchAlone;
@@ -664,6 +666,7 @@ namespace umbriel {
           && matchFullscreen == other.matchFullscreen
           && matchMaximized == other.matchMaximized
           && matchMaximizedToEdges == other.matchMaximizedToEdges
+          && matchWindowedFullscreen == other.matchWindowedFullscreen
           && matchPinned == other.matchPinned
           && matchScratchpad == other.matchScratchpad
           && matchAlone == other.matchAlone
