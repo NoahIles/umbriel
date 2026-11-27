@@ -65,20 +65,21 @@ window_effect = "scanlines"
 
 These update while the window is open.
 
-| Selector                      | Matches                                                                                                                                                    |
-| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `match.output`                | The output the window is on, or for an opening window, the output its placement rules select. See [Per-monitor rules](#per-monitor-rules).                 |
-| `match.layout`                | The workspace layout: `"scrolling"`, `"dwindle"`, `"master"`, or `"stacking"`.                                                                             |
-| `match.is_focused`            | Focus.                                                                                                                                                     |
-| `match.is_floating`           | Floating.                                                                                                                                                  |
-| `match.is_fullscreen`         | Fullscreen.                                                                                                                                                |
-| `match.is_maximized`          | Maximized, including maximized to the edges.                                                                                                               |
-| `match.is_maximized_to_edges` | Maximized to the edges.                                                                                                                                    |
-| `match.is_pinned`             | Pinned.                                                                                                                                                    |
-| `match.is_scratchpad`         | In a scratchpad.                                                                                                                                           |
-| `match.is_alone`              | Alone in its workspace's tiled layout. See [Rules for a lone window](window-rules-placement.md#rules-for-a-lone-window).                                   |
-| `match.is_only_window`        | The only window on its workspace, floating ones included. See [Borders that show window state](window-rules-appearance.md#borders-that-show-window-state). |
-| `match.is_cast_target`        | Captured by a window share or window screenshot. See [Borders that show window state](window-rules-appearance.md#borders-that-show-window-state).          |
+| Selector                       | Matches                                                                                                                                                    |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `match.output`                 | The output the window is on, or for an opening window, the output its placement rules select. See [Per-monitor rules](#per-monitor-rules).                 |
+| `match.layout`                 | The workspace layout: `"scrolling"`, `"dwindle"`, `"master"`, or `"stacking"`.                                                                             |
+| `match.is_focused`             | Focus.                                                                                                                                                     |
+| `match.is_floating`            | Floating.                                                                                                                                                  |
+| `match.is_fullscreen`          | Fullscreen.                                                                                                                                                |
+| `match.is_maximized`           | Maximized, including maximized to the edges.                                                                                                               |
+| `match.is_maximized_to_edges`  | Maximized to the edges.                                                                                                                                    |
+| `match.is_windowed_fullscreen` | Told it is fullscreen by `window-toggle-windowed-fullscreen` while it keeps its size.                                                                      |
+| `match.is_pinned`              | Pinned.                                                                                                                                                    |
+| `match.is_scratchpad`          | In a scratchpad.                                                                                                                                           |
+| `match.is_alone`               | Alone in its workspace's tiled layout. See [Rules for a lone window](window-rules-placement.md#rules-for-a-lone-window).                                   |
+| `match.is_only_window`         | The only window on its workspace, floating ones included. See [Borders that show window state](window-rules-appearance.md#borders-that-show-window-state). |
+| `match.is_cast_target`         | Captured by a window share or window screenshot. See [Borders that show window state](window-rules-appearance.md#borders-that-show-window-state).          |
 
 > [!NOTE]
 > `match.layout` follows the workspace layout, floating windows included. A window without a workspace does not match it, so use it for live settings, not for where a window opens.

@@ -654,6 +654,7 @@ namespace umbriel {
         .fullscreen = scheduledFullscreen(),
         .maximized = scheduledMaximized(),
         .maximizedToEdges = m_maximizedToEdges,
+        .windowedFullscreen = m_windowedFullscreen,
         .pinned = m_pinned,
         .scratchpad = m_inScratchpad,
         .alone = isAloneInLayout(),
